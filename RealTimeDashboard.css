@@ -1,0 +1,78 @@
+.dashboard-container {
+  width: 100%;
+  padding: 20px;
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Wrap for centering + scroll */
+.chart-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+.chart-container-scroll {
+  min-width: 1200px; /* Controls scrollability width */
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+/* Makes chart expand fully inside its box */
+.chart-container-scroll canvas {
+  width: 100% !important;
+  height: 400px !important;
+}
+
+
+.chart-inner {
+  min-width: 1200px;
+  height: 500px;
+}
+
+.chart-container-scroll canvas {
+  height: 100% !important;
+}
+
+.table-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.table-container {
+  width: 90%;
+  max-height: 220px;
+  overflow-y: auto;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table thead {
+  background: #007bff;
+  color: white;
+  font-size: 14px;
+}
+
+.data-table th,
+.data-table td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-size: 13px;
+}
+
+.data-table tbody tr:nth-child(even) {
+  background: #f2f2f2;
+}

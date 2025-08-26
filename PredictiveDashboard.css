@@ -1,0 +1,177 @@
+/*  Enable Full Page Scrolling */
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow-x: auto; /*  Enables left-right scrolling */
+    overflow-y: auto;
+    margin: 0;
+    padding: 0;
+}
+
+/*  Main Dashboard Container */
+.dashboard-container {
+    min-width: 1400px; /*  Expands to fit content */
+    max-width: 100%;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /*  Center content */
+    gap: 20px;
+    overflow-x: auto;
+}
+
+/*  Sidebar Fix */
+.sidebar {
+    width: 250px;
+    position: fixed;
+    height: 100%;
+    overflow-y: auto;
+}
+
+/*  Fix Main Content Alignment */
+.main-content {
+    margin-left: 260px;
+    padding: 20px;
+    width: calc(100% - 280px);
+    overflow-x: auto;
+}
+
+/*  Fix Table & Chart Section Layout */
+.content-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/*  Alerts, Reports, and Charts */
+.alerts-section, .reports-section, .chart-section {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 1200px;
+}
+
+/*  Fix Table Wrapping & Alignment */
+.table-container {
+    width: 100%;
+    max-width: 1200px; /*  Ensures proper alignment */
+    overflow-x: auto; /*  Enables horizontal scrolling if needed */
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+/*  Table Styling */
+table {
+    width: 100%;
+    min-width: 1000px; /*  Ensures table does not shrink */
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+/*  Fix Column Sizing */
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    white-space: nowrap; /*  Prevents text wrapping */
+}
+
+/*  Fix Table Header */
+th {
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+/*  Hover Effect */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/*  Center Table Content */
+.reports-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*  Fix Download Report Button */
+.download-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.download-button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 300px;
+    text-align: center;
+}
+
+.download-button:hover {
+    background-color: #0056b3;
+}
+
+/*  Chart Section */
+.chart-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: auto;
+}
+
+/*  Responsive Fix for Mobile */
+@media screen and (max-width: 1024px) {
+    .dashboard-container {
+        min-width: 100%;
+    }
+    .sidebar {
+        width: 180px;
+    }
+    .main-content {
+        margin-left: 200px;
+    }
+    .table-container {
+        overflow-x: auto;
+        padding: 10px;
+    }
+
+    table {
+        min-width: 900px; /*  Ensures content fits */
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .dashboard-container {
+        min-width: 100%;
+    }
+    .sidebar {
+        width: 100px;
+    }
+    .main-content {
+        margin-left: 120px;
+    }
+    th, td {
+        font-size: 12px;
+    }
+}

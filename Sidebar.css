@@ -1,0 +1,42 @@
+.dashboard-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+  background: #001f3f;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  color: #28a745; /* bright green or use any hex code you like */
+}
+
+.dashboard-content {
+  margin-left: 260px;
+  padding: 20px;
+  width: 100%;
+}
+
+/* Sidebar items should show pointer cursor */
+.sidebar ul li {
+  cursor: pointer; /* Ensures pointer appears on hover */
+  padding: 10px;
+  transition: background 0.3s;
+}
+
+/* Sidebar items change color when hovered */
+.sidebar ul li:hover {
+  background: #003366; /* Darker blue */
+}
+
+/* Additional styling for clickable elements */
+.clickable {
+  cursor: pointer;
+}

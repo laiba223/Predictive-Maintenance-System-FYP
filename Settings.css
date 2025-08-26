@@ -1,0 +1,53 @@
+.settings-container {
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .profile-section, .password-section {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-left: 5px solid green;
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+  
+  input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .change-btn {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+  .change-btn:hover {
+    background-color: #0056b3;
+  }
+  
+  .logout-btn {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .logout-btn:hover {
+    background-color: #a30e0e;
+  }
+  

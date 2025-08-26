@@ -1,0 +1,62 @@
+.find-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Make heading more prominent */
+.find-container h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+.find-container input[type="file"] {
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.find-container select {
+    padding: 8px;
+    width: 70%;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.find-container button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.find-container button:hover {
+    background-color: #0056b3;
+}
+
+.find-container button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+.result-box {
+    margin-top: 20px;
+    background: #f1f1f1;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #222;
+}

@@ -1,0 +1,121 @@
+.preprocessing-container {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+input[type="file"] {
+    display: block;
+    margin: 10px auto;
+}
+
+button {
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.header-selection {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.header-list {
+    list-style: none;
+    padding: 0;
+}
+
+.header-item {
+    background: #f8f9fa;
+    padding: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    cursor: grab;
+}
+
+.delete-icon {
+    color: red;
+    cursor: pointer;
+}
+
+.add-header {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.add-header input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.add-icon {
+    color: green;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.save-button {
+    margin-top: 15px;
+    background-color: #28a745;
+}
+.train-button {
+    margin-top: 15px;
+    background-color: #17a2b8; /* Teal/Blueish-Green */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.train-button:hover {
+    background-color: #117a8b;
+}
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #ddd;
+    border-radius: 5px;
+    margin-top: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #007bff;
+    width: 0%;
+    transition: width 0.3s ease-in-out;
+}
+
+.progress-bar span {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 0;
+    left: 0;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+}
